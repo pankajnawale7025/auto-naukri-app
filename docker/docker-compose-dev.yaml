@@ -1,0 +1,13 @@
+name : auto_naukri_dev
+services:
+  postgres:
+    image: postgres:17.5-bullseye
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: auto_naukri_db_dev
+      POSTGRES_USER: auto_naukri
+      POSTGRES_PASSWORD: auto_naukri_dev
+    container_name: ${COMPOSE_PROJECT_NAME}_db
+    volumes:
+        - E:/docker volume/docker/${COMPOSE_PROJECT_NAME}/postgres/data:/var/lib/postgresql/data

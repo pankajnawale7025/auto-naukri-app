@@ -7,9 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 @EnableAdminServer
 public class AutoNaukriAppApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(AutoNaukriAppApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(AutoNaukriAppApplication.class, args);
+    }
 }
